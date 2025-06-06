@@ -1,6 +1,6 @@
-# Nimbus Troubleshooting Guide
+# Nimbus Care and Feeding Guide
 
-Welcome to the Nimbus Troubleshooting Guide. This wiki provides step-by-step diagnostics and resolutions for issues commonly encountered when using Nimbus and connected VoIP devices.
+Welcome to the Nimbus Guide. This wiki provides step-by-step diagnostics and resolutions for issues commonly encountered when using Nimbus and connected VoIP devices.
 
 
 ## 🧱 Troubleshooting Layers
