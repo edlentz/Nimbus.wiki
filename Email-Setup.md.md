@@ -1,0 +1,34 @@
+The best way to use the Voicemail to Email function is to request an email account from the customer.  Using the built in system will work for a short time until the security of the recipients email system blockes our local email.  Using a Gmail account will work but you need to enable the APP password.
+📌 Step 1: Enable "App Passwords" in Gmail
+Important: You must have 2-Step Verification enabled in your Google Account.
+
+Go to: https://myaccount.google.com/apppasswords
+
+Select Mail for the app, and Other for the device (enter FreePBX Server).
+
+Click Generate.
+
+Copy the 16-character app password. You'll need it.
+
+
+Step 2 In the FreePBX admin interface:
+
+Go to Admin → System Admin → Email Setup
+
+Choose SMTP as the mail type.
+
+Fill in the details:
+
+SMTP Server: smtp.gmail.com
+
+Port: 587
+
+Username: your Gmail address
+
+Password: the App Password
+
+TLS: Yes
+
+Submit and Apply Config.
+
+You can go to the Debug tab and send a test email to check to see if the email is delivered.
