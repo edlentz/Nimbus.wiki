@@ -1,0 +1,1 @@
+This VPN server page is for setting up an OpenVPN server that the phones can connect to the system.  At this point ClearlyIP phones can use this for our customers.  The firewall settings for a VPN like this only requires a single port to be open to the phone system.  The phones will get an IP from the phone system and connect.
