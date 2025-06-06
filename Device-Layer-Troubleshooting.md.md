@@ -19,6 +19,7 @@
 - Use STUN if behind NAT
 - Reboot or reset and re-provision
 - Banned in Intrusion Detection?
+- No handset audio -- is the curly cord plugged into the correct jack on the phone?
 
 ## Devices Overview
 
