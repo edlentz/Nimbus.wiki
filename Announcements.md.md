@@ -1,0 +1,1 @@
+Announcements are recordings (make in the system recordings section) that you can create and assign to be played at various ares within the system.  After being played they have a destination to send the caller
