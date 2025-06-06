@@ -33,7 +33,7 @@ Welcome to the Nimbus Guide. This wiki provides step-by-step diagnostics and res
 
 |  |  |  |  |
 |--|--|--|--|
-| [Asterisk Info](Asteriskinfo.md) | [Asterisk Logfiles](Asterisk-Logfiles.md) | [CDR Reports](CDRReports.md) | [Print Estensions](Print-Extensions.md)
+| [Asterisk Info](Asteriskinfo.md) | [Asterisk Logfiles](Asterisk-Logfiles.md) | [CDR Reports](CDRReports.md) | [Print Extensions](Print-Extensions.md)
 
 ## 🧱 Troubleshooting Layers
 
