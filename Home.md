@@ -3,6 +3,9 @@
 Welcome to the Nimbus Guide. This wiki provides step-by-step diagnostics and resolutions for issues commonly encountered when using Nimbus and connected VoIP devices.  We will also endevour to explain the features of this system and offer tips and tricks as well.
 
 ##     Nimbus Features
+       Admin Tab
+         - [Administrators](Admin - Administrators)
+
 
 ## 🧱 Troubleshooting Layers
 
