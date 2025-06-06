@@ -1,0 +1,1 @@
+On this page you will get information on how much drive space is being used.  Yiou also can setup an email adderss to alert someone when the hard drive is getting full
