@@ -1,0 +1,1 @@
+On this page you can enter asterisk CLI commands and get responses without logging onto the system over a terminal connection.  
