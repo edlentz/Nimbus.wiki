@@ -4,7 +4,7 @@ Welcome to the Nimbus Guide. This wiki provides step-by-step diagnostics and res
 
 ##     Nimbus Features
        Admin Tab
-         - [Administrators](Admin - Administrators)
+         - [Administrators](Admin - Administrators.md)
 
 
 ## 🧱 Troubleshooting Layers
