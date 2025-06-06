@@ -4,7 +4,6 @@ Welcome to the Nimbus Guide. This wiki provides step-by-step diagnostics and res
 
 # Nimbus Feature
 ## Admin Tab                                        
-## System Management
 
 |  |  |  |  |
 |--|--|--|--|
