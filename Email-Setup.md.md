@@ -1,5 +1,6 @@
 The best way to use the Voicemail to Email function is to request an email account from the customer.  Using the built in system will work for a short time until the security of the recipients email system blockes our local email.  Using a Gmail account will work but you need to enable the APP password.
-📌 Step 1: Enable "App Passwords" in Gmail
+
+Step 1: Enable "App Passwords" in Gmail
 Important: You must have 2-Step Verification enabled in your Google Account.
 
 Go to: https://myaccount.google.com/apppasswords
