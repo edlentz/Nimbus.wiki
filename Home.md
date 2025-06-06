@@ -2,7 +2,7 @@
 
 Welcome to the Nimbus Guide. This wiki provides step-by-step diagnostics and resolutions for issues commonly encountered when using Nimbus and connected VoIP devices.  We will also endevour to explain the features of this system and offer tips and tricks as well.
 
-# Nimbus Feature
+# Nimbus Programming
 ## Admin Tab                                        
 
 |  |  |  |  |
@@ -27,6 +27,14 @@ Welcome to the Nimbus Guide. This wiki provides step-by-step diagnostics and res
 |--|--|--|--|
 | [Clearly Trunking](Clearly-Trunks.md) | [Dahdi Config](Dahdi-Config.md) | [Firewall](Firewall.md) | [Inbound Routes](Inbound-routes.md) |
 | [Outbound Routes](Outbound-Routes.md) | [Trunks](Trunks.md) | &nbsp; | &nbsp; |
+
+
+## Reports Tab
+
+|  |  |  |  |
+|--|--|--|--|
+
+| [Asterisk Info](Asteriskinfo.md) | [Asterisk Logfiles](Asterisk-Logfiles.md) | [CDR Reports](CDRReports.md) | [Print Estensions](Print-Extensions.md)
 
 ## 🧱 Troubleshooting Layers
 
