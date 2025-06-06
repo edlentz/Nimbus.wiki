@@ -19,6 +19,14 @@ Welcome to the Nimbus Guide. This wiki provides step-by-step diagnostics and res
 
 ## Applications  Tab
 
+- [Announcements](Announcements.md)                  - [MIsc Applications](Misc-Applications.md)
+- [Calendar](Calendar.md)
+- [Call Flow Control](call-flow-control.md)
+- [Conferences](Conferences.md)
+- [Directory](Directory.md)
+- [Extensions](Extensions.md)
+- [IVR](IVR.md)
+
 
 ## 🧱 Troubleshooting Layers
 
@@ -27,8 +35,6 @@ Welcome to the Nimbus Guide. This wiki provides step-by-step diagnostics and res
 - [RTP Layer Troubleshooting](RTP-Layer-Troubleshooting.md)
 - [PBX Layer Troubleshooting](PBX-Layer-Troubleshooting.md)
 - [Device Layer Troubleshooting](Device-Layer-Troubleshooting.md)
-
----
 
 ## 🛠️ Tools & References
 
