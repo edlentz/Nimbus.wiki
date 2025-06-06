@@ -1,1 +1,21 @@
-Welcome to the Nimbus wiki!
+# NimbusTroubleshooting Guide
+
+Welcome to the Nimbus Troubleshooting Guide. This wiki provides step-by-step diagnostics and resolutions for issues commonly encountered when using Nimbus and connected VoIP devices.
+
+
+## 🧱 Troubleshooting Layers
+
+- [Network Layer Troubleshooting](Network-Layer-Troubleshooting.md)
+- [SIP Layer Troubleshooting](SIP-Layer-Troubleshooting.md)
+- [RTP Layer Troubleshooting](RTP-Layer-Troubleshooting.md)
+- [PBX Layer Troubleshooting](PBX-Layer-Troubleshooting.md)
+- [Device Layer Troubleshooting](Device-Layer-Troubleshooting.md)
+
+---
+
+## 🛠️ Tools & References
+
+- [Common Issues and Fixes](Common-Issues-and-Fixes.md)
+- [Troubleshooting Commands](Troubleshooting-Commands.md)
+- [Security Best Practices](Security-Best-Practices.md)
+- [Resources and Links](Resources-and-Links.md)
