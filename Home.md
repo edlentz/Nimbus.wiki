@@ -10,6 +10,7 @@ Welcome to the Nimbus Guide. This wiki provides step-by-step diagnostics and res
 - [Blacklist](Blacklist.md)
 - [Bulk Handler](Bulk-Handler.md)
 - [Config Edit](Config-Edit.md)
+- [DNS](DNS.md)
 - [Feature Codes](Feature-Codes.md)
 - [Module Admin](Module-Admin.md)
 - [System Admin](System-Admin.md)
