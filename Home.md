@@ -35,6 +35,17 @@ Welcome to the Nimbus Guide. This wiki provides step-by-step diagnostics and res
 |--|--|--|--|
 | [Asterisk Info](Asteriskinfo.md) | [Asterisk Logfiles](Asterisk-Logfiles.md) | [CDR Reports](CDRReports.md) | [Print Extensions](Print-Extensions.md)
 
+
+## Settings Tab
+
+|  |  |  |  |
+|--|--|--|--|
+| [Advanced Settings](AdvancedSettings.md) | [Asterisk SIP settings](AsteriskSettings.md) | [CQ Devices](CQDevices.md) | [Clearly Anywhere](ClearlyAnywhere.md) |
+
+
+
+
+
 ## 🧱 Troubleshooting Layers
 
 - [Network Layer Troubleshooting](Network-Layer-Troubleshooting.md)
