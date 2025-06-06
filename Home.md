@@ -41,12 +41,11 @@ Welcome to the Nimbus Guide. This wiki provides step-by-step diagnostics and res
 |  |  |  |  |
 |--|--|--|--|
 | [Advanced Settings](AdvancedSettings.md) | [Asterisk SIP settings](AsteriskSettings.md) | [CQ Devices](CQDevices.md) | [Clearly Anywhere](ClearlyAnywhere.md) |
-|[Endpoint Manager](EndpointManager.md) | [Extension Settings](ExtensionSettings.md) | [Music on Hold](MOH.md) | [Voicemail Admin](Voicemailadmin.md) |
+|[Endpoint Manager](EndpointManager.md) | [Extension Settings](ExtensionSettings.md) | [Filestore](Filestore.md) | [Music on Hold](MOH.md) |     
+| [Voicemail Admin](VoicemailAdmin.md) | &nbsp; | &nbsp; | &nbsp; |
 
 
-
-
-## 🧱 Troubleshooting Layers
+# 🧱 Troubleshooting Layers
 
 - [Network Layer Troubleshooting](Network-Layer-Troubleshooting.md)
 - [SIP Layer Troubleshooting](SIP-Layer-Troubleshooting.md)
