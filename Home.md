@@ -21,7 +21,12 @@ Welcome to the Nimbus Guide. This wiki provides step-by-step diagnostics and res
 | [MIsc Destinations](Misc-Destinations.md) | [Paging and Intercom](Paging-Intercom.md) | [Parking](Parking.md) | [Queues](Queues.md) |
 | [Ring Groups](Ring-Groups.md) | [Time Conditions](Time-Conditions.md) | [Time Groups](Time-Groups.md) | [Ring Groups](Ring-Groups.md) |
 
+## Connectivity Tab
 
+|  |  |  |  |
+|--|--|--|--|
+| [Clearly Trunking](Clearly-Trunks.md) | [Dahdi Config](Dahdi-Config.md) | [Firewall](Firewall.md) | [Inbound Routes](Inbound-routes.md) |
+| [Outbound Routes](Outbound-Routes.md) | [Trunks](Trunks.md) | &nbsp; | &nbsp; |
 
 ## 🧱 Troubleshooting Layers
 
