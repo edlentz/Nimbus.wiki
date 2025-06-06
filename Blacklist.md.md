@@ -1,0 +1,1 @@
+On this page you can manage phone numbers that the users have Black listed and change the settings on what to do with a Black listed number
