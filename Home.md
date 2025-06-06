@@ -5,6 +5,17 @@ Welcome to the Nimbus Guide. This wiki provides step-by-step diagnostics and res
 ##     Nimbus Features
        Admin Tab
 - [Administrators](Admin-Administrators.md)
+- [Asterisk CLI](asterisk-CLI.md)
+- [Backup and Restore](Backup-Restore.md)
+- [Blacklist](Blacklist.md)
+- [Bulk Handler](Bulk-Handler.md)
+- [Config Edit](Config-Edit.md)
+- [Feature Codes](Feature-Codes.md)
+- [Module Admin](Module-Admin.md)
+- [System Admin](System-Admin.md)
+- [System  Recordings](System-Recordings.md)
+- [User Management](User-Management.md)
+
 
 
 ## 🧱 Troubleshooting Layers
