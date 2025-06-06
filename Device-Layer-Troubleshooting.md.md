@@ -18,6 +18,7 @@
 - Set correct time zone and NTP
 - Use STUN if behind NAT
 - Reboot or reset and re-provision
+- Banned in Intrusion Detection?
 
 ## Devices Overview
 
