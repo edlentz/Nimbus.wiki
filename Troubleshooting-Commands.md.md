@@ -1,8 +1,9 @@
 # Troubleshooting Commands
 
 ## SIP & PJSIP
-```bash
-sip show peers
+These commands can be used under the Admin/Asterisk CLI
+
+sip show peers 
 sip set debug on
 pjsip show endpoints
 pjsip set logger on
