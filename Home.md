@@ -17,6 +17,7 @@ Welcome to the Nimbus Guide. This wiki provides step-by-step diagnostics and res
 - [System  Recordings](System-Recordings.md)
 - [User Management](User-Management.md)
 
+## Applications  Tab
 
 
 ## 🧱 Troubleshooting Layers
