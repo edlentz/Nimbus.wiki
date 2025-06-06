@@ -19,12 +19,11 @@ Welcome to the Nimbus Guide. This wiki provides step-by-step diagnostics and res
 
 ## Applications Tab
 
-| Column 1 | Column 2 |
-|----------|----------|
-| [Announcements](Announcements.md) | [Misc Applications](Misc-Applications.md) |
-| [Calendar](Calendar.md) | [Call Flow Control](call-flow-control.md) |
-| [Conferences](Conferences.md) | [Directory](Directory.md) |
-| [Extensions](Extensions.md) | [IVR](IVR.md) |
+|  |  |  |  |
+|--|--|--|--|
+| [Announcements](Announcements.md) | [Misc Applications](Misc-Applications.md) | [Calendar](Calendar.md) | [Call Flow Control](call-flow-control.md) |
+| [Conferences](Conferences.md) | [Directory](Directory.md) | [Extensions](Extensions.md) | [IVR](IVR.md) |
+
 
 
 
