@@ -19,7 +19,7 @@ Welcome to the Nimbus Guide. This wiki provides step-by-step diagnostics and res
 
 ## Applications  Tab
 
-- [Announcements](Announcements.md) |[MIsc Applications](Misc-Applications.md)
+- [Announcements](Announcements.md) |        [MIsc Applications](Misc-Applications.md)
 - [Calendar](Calendar.md)
 - [Call Flow Control](call-flow-control.md)
 - [Conferences](Conferences.md)
