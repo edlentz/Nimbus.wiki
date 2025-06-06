@@ -41,7 +41,7 @@ Welcome to the Nimbus Guide. This wiki provides step-by-step diagnostics and res
 |  |  |  |  |
 |--|--|--|--|
 | [Advanced Settings](AdvancedSettings.md) | [Asterisk SIP settings](AsteriskSettings.md) | [CQ Devices](CQDevices.md) | [Clearly Anywhere](ClearlyAnywhere.md) |
-
+|[Endpoint Manager](EndpointManager.md) | [Extension Settings](ExtensionSettings.md) | [Music on Hold](MOH.md) | [Voicemail Admin](Voicemailadmin.md) |
 
 
 
