@@ -1,0 +1,1 @@
+The Time Zone is important for the Time Groups to operate properly.  If you change the time zone apply the change and reboot the system.  Sometimes your area is not in the dropdown list of zones.  Pick the closed one you can and that shoul dwork.
