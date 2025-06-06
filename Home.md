@@ -17,15 +17,15 @@ Welcome to the Nimbus Guide. This wiki provides step-by-step diagnostics and res
 - [System  Recordings](System-Recordings.md)
 - [User Management](User-Management.md)
 
-## Applications  Tab
+## Applications Tab
 
-- [Announcements](Announcements.md) |        [MIsc Applications](Misc-Applications.md)
-- [Calendar](Calendar.md)
-- [Call Flow Control](call-flow-control.md)
-- [Conferences](Conferences.md)
-- [Directory](Directory.md)
-- [Extensions](Extensions.md)
-- [IVR](IVR.md)
+| Column 1 | Column 2 |
+|----------|----------|
+| [Announcements](Announcements.md) | [Misc Applications](Misc-Applications.md) |
+| [Calendar](Calendar.md) | [Call Flow Control](call-flow-control.md) |
+| [Conferences](Conferences.md) | [Directory](Directory.md) |
+| [Extensions](Extensions.md) | [IVR](IVR.md) |
+
 
 
 ## 🧱 Troubleshooting Layers
