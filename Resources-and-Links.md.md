@@ -6,3 +6,4 @@
 - [Endpoint Manager Wiki](https://wiki.freepbx.org/display/FPG/Endpoint+Manager)
 - [Wireshark RTP Analysis](https://wiki.wireshark.org/VoIP_calls)
 - [TangoPBX Community](https://community.tangopbx.org)
+- [Freepbx Community](https://community.freepbx.org)
