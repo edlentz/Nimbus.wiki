@@ -1,0 +1,1 @@
+Music can be uploaded here in either MP3 or .wav format.  Keep the format simple, Stereo doesn't work.  Most clips should be no longer than about 45 sec to a minute.  If you have more than one the system will rotate through the files one at a time.  You can adjust the volume of the audio as you upload the file, not after.
