@@ -37,3 +37,9 @@ You can go to the Debug tab and send a test email to check to see if the email i
 Main Page:
 ![image](https://github.com/user-attachments/assets/e69cbdcb-03cb-4efc-8be1-2f56bc1c9c91)
 
+Debug page:
+This page will give you the last 50 entries in the email log.  You also can sent a test message to any email you want to make sure the system is working.
+![image](https://github.com/user-attachments/assets/301370d5-b49f-494f-a7d2-bce9679922d6)
+
+
+
