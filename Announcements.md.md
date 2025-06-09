@@ -1,4 +1,4 @@
-Announcements are recordings (make in the system recordings section) that you can create and assign to be played at various ares within the system.  After being played they have a destination to send the caller
+Announcements are recordings (make in the system recordings section) that you can create and assign to be played at various areas within the system.  After being played they have a destination to send the caller
 
 ![image](https://github.com/user-attachments/assets/d5dca476-2802-46c0-a831-8b0ff9bf2274)
 
