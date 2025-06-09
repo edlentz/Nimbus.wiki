@@ -33,3 +33,7 @@ TLS: Yes
 Submit and Apply Config.
 
 You can go to the Debug tab and send a test email to check to see if the email is delivered.
+
+Main Page:
+![image](https://github.com/user-attachments/assets/e69cbdcb-03cb-4efc-8be1-2f56bc1c9c91)
+
