@@ -84,3 +84,5 @@ Time Ranges | Define one or more conditions based on:
 <p data-start="3089" data-end="3126"><strong data-start="3089" data-end="3126">IVR redirection based on schedule</strong></p></li></ul><!--EndFragment-->
 </body>
 </html>
+
+![image](https://github.com/user-attachments/assets/1fa04407-40b7-4be2-9965-0a89fb76f7a3)
