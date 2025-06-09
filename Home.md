@@ -59,3 +59,4 @@ Welcome to the Nimbus Guide. This Wiki will try to take some mystery out of sett
 - [Troubleshooting Commands](Troubleshooting-Commands.md)
 - [Security Best Practices](Security-Best-Practices.md)
 - [Resources and Links](Resources-and-Links.md)
+- [Sngrep Tutotial](https://www.youtube.com/watch?v=MfLXXqK8wlA)
