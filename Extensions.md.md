@@ -1,4 +1,3 @@
-![image](https://github.com/user-attachments/assets/561dad63-53dc-44bd-afbc-9ee44933ff60)
 
 <html>
 <body>
