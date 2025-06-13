@@ -45,7 +45,7 @@ Welcome to the Nimbus Guide. This Wiki will try to take some mystery out of sett
 | [Voicemail Admin](VoicemailAdmin.md) | &nbsp; | &nbsp; | &nbsp; |
 
 
-# Troubleshooting Layers
+# Troubleshooting 
 
 - [Network Layer Troubleshooting](Network-Layer-Troubleshooting.md)
 - [SIP Layer Troubleshooting](SIP-Layer-Troubleshooting.md)
