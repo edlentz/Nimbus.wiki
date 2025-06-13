@@ -52,6 +52,7 @@ Welcome to the Nimbus Guide. This Wiki will try to take some mystery out of sett
 - [RTP Layer Troubleshooting](RTP-Layer-Troubleshooting.md)
 - [PBX Layer Troubleshooting](PBX-Layer-Troubleshooting.md)
 - [Device Layer Troubleshooting](Device-Layer-Troubleshooting.md)
+- [ClearlyIPFax Device Problems](ClearlyIPFAX.md)
 
 ## Tools & References
 
