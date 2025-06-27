@@ -9,4 +9,4 @@ The entries for the ports below are the most common ones needed.  If you want to
 | 5060 -20000 | UDP | SIP/PJSIP signalling and audio for remote phones |
 | 4569 | TCP/UDP | IAX connection to another system|
 | 22| TCP | SSH programming for tech support|
-| 4445 | TCP| Port for the NImbus Dashboard|
+| 4445 | TCP| Port for the Nimbus Dashboard|
