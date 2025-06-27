@@ -1,9 +1,12 @@
 ### Firewall settings.
 
-Remote phones:
-tcp 80 -2580  This is for the provisioning of CQ phones.
-udp 5060 - 20000  This includes ports for signalling either SIP or PJsip and the ports for audio.
-tcp 56222  >>>  port 22 Outside port 56222 to port 22 on th ephone system.  SSH access for CQ Simple LLC  Open to 66.188.45.2 (CQ Simple WAN IP)
-4445 TCP FoP2 dashboard, Only if there are remote users for the dashboard.
+The entries for the ports below are the ones needed at the system.  If you want to mask these ports from outside your network you can change them using port forwarding.  For instance you could set the outside port for programming to 58080 and change it to 80 when it gets to the system.  Same as 56222 to port 22 for SSH connections.  Better yet, if you have a static ip at your office and you will be programming from there only, you can use (if your firewall allows) a feature that limits where the connection can come from ie: if a connection for port 22 comes from your office WAN ip the firewall will forward the connection to the system.  IF it doesn't then the connection is denied.  This is best practice for securing your system.
 
-If possible open these ports ONLY to the distant network WAN IP.  This would only work if the distant WAN is a static IP.
+
+|    Port     |   Protocol    |    Usage      |
+| :------- | :------ | :------- |
+| 80 - 2580  |   TCP  | System and phone programmig   |
+| 5060 -20000 | UDP | SIP/PJSIP signalling and audio for remote phones |
+| 4569 | TCP/UDP | IAX connection to another system|
+| 22| TCP | SSH programming for tech support|
+| 4445 | TCP| port for the NImbus Dashboard|
