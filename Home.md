@@ -34,7 +34,7 @@ Welcome to the Nimbus Guide. This Wiki will try to take some mystery out of sett
 |  |  |  |  |
 |--|--|--|--|
 | [Asterisk Info](Asteriskinfo.md) | [Asterisk Logfiles](Asterisk-Logfiles.md) | [CDR Reports](CDRReports.md) | [Print Extensions](Print-Extensions.md)|
-| [Dial PLan Visible](DialplanVisualizer) | &nbsp; | &nbsp; | &nbsp; 
+| [Dial Plan Visible](DialplanVisualizer) | &nbsp; | &nbsp; | &nbsp; 
 
 
 ## Settings Tab
