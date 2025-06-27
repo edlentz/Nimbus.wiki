@@ -1,3 +1,3 @@
-| | | |
+
 |--|--|--|
 |Port used|Protocol| Usage |
